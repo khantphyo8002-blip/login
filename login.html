@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    body{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+    .box{
+    background-image: url("amazing-beautiful-sky-with-clouds.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 450px;
+    height: 350px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px gray;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h2{
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.fff{
+    padding: 8px 13px;
+    border: none;
+    outline: none;
+    border: 2px solid blue;
+    width: 300px;
+    border-radius: 20px;
+    font-size: 15px;
+
+}
+.login{
+    border: none;
+    outline: none;
+    border: 2px solid blue;
+    border-radius: 7px;
+    padding: 5px 15px;
+    font-size: 15px;
+    margin-top: 30px;
+}
+.login:hover{
+    background-color: blue;
+    color: white;
+    transform: scale(1.1);
+}
+.error{
+    color: red;
+    margin-bottom: 7px;
+}
+
+</style>
+<body>
+    <div class="box"> 
+        <form action="" method="post">
+            <h2>Login Form</h2>
+            <input type="text" name="username" id="" placeholder="Enter your name" class="fff"><br>
+            <div class="error">enter your name <?php if(isset($nameerror)){ echo $nameerror; } ?> </div>
+
+            <input type="email" name="useremail" id="" placeholder="Enter your email" class="fff"><br>
+            <div class="error"> <?php if(isset($emailerror)){ echo $emailerror; } ?> </div><br>
+
+            <input type="password" name="userpassword" id="" placeholder="Enter your password" class="fff">
+            <div class="error"> <?php if(isset($passerror)){ echo $passerror; } ?> </div>
+
+            <div style="display: flex; justify-content: center;">
+                <input type="submit" value="Login" name="submit" class="login">
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>
